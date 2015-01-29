@@ -9,6 +9,12 @@ The Qthreads OpenMP implementation has proven to load-balance and scale better t
 * [Data Structures](https://github.com/Qthreads/qthreads/wiki/Data-Structures) - information about C-based lock-free data structures provided by the Qthreads library.
 * [qtCnC](https://github.com/Qthreads/qthreads/wiki/qtCnC) - usage information for the Qthreads implementation of the Concurrent Collections model.
 
+### Mailing lists
+
+Add mailing list references too:
+* [Chapel integration](https://groups.google.com/forum/#!forum/qthreads-chapel)
+* [General discussion](https://groups.google.com/forum/#!forum/qthreads)
+
 ### Projects That Use and/or Contribute to Qthreads 
 
  * [MAESTRO](http://www.renci.org/focus-areas/computing-technology/maestro)
