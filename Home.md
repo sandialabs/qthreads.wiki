@@ -17,10 +17,11 @@ Add mailing list references too:
 
 ### Projects That Use and/or Contribute to Qthreads 
 
- * [MAESTRO](http://www.renci.org/focus-areas/computing-technology/maestro)
  * [Chapel](http://chapel.cray.com/)
- * [MTGL](https://software.sandia.gov/trac/mtgl)
+ * [Kokkos](http://trilinos.org/packages/kokkos/)
+ * [MAESTRO](http://www.renci.org/focus-areas/computing-technology/maestro)
  * [MeGraphs](https://software.sandia.gov/trac/MEGRAPHS/wiki)
+ * [MTGL](https://software.sandia.gov/trac/mtgl)
 
 ### Platforms & Requirements 
 
