@@ -89,6 +89,7 @@ To cite sherwood, please use:
 
 Additional related publications:
 
+  * _[Early Experiences Co-Scheduling Work and Communication Tasks for Hybrid MPI+X Applications](http://dl.acm.org/citation.cfm?id=2690885)_<br>Dylan Stark, Richard Barrett, Ryan Grant, Stephen Olivier, Kevin Pedretti and Courtenay Vaughan<br>In the Proceedings of the 2014 Workshop on Exascale MPI (ExaMPI), IEEE Press, 2014.
   * _[Adaptive Scheduling Using Performance Introspection](http://www.renci.org/wp-content/uploads/2012/07/TR-12-02.pdf)_<br>Allan Porterfield, Rob Fowler, Anirban Mandal, David O’Brien, Stephen L. Olivier, Michael Spiegel<br>RENCI Technical Report TR-12-02, December 2012.
   * _[The Chapel Tasking Layer Over Qthreads](http://code.google.com/p/qthreads/downloads/detail?name=CUG11-wheeler.pdf)_<br>Kyle B. Wheeler, Richard C. Murphy, Dylan Stark, Bradford L. Chamberlain<br>In the Proceedings of the Cray User Group 2011, June 2011.
   * _[Scheduling Task Parallelism on Multi-Socket Multicore Systems](http://doi.acm.org/10.1145/1988796.1988804)_<br>Stephen Olivier, Allan Porterfield, Kyle Wheeler, and Jan Prins<br>In the Proceedings of the 25th International Conference on Supercomputing (ICS ‘11, in the ROSS ‘11 workshop), ACM Press, 2011.
