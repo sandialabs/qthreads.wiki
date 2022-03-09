@@ -1,4 +1,4 @@
-[qalloc_checkpoint](APIReference/qalloc_checkpoint.html)
+[qalloc_checkpoint](APIReference/qalloc_checkpoint.md)
 [qalloc_cleanup](APIReference/qalloc_cleanup.html)
 qalloc_dynfree.html
 qalloc_dynmalloc.html
